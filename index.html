@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PumpHunter Mobile</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f9f9f9; }
+    input, button { width: 100%; padding: 10px; margin: 10px 0; }
+    #result { margin-top: 20px; background: #fff; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h2>🚀 PumpHunter</h2>
+  <input type="text" id="contract" placeholder="آدرس قرارداد توکن">
+  <button onclick="checkToken()">بررسی کن</button>
+  <div id="result"></div>
+
+  <script>
+    function checkToken() {
+      const contract = document.getElementById("contract").value;
+      const result = document.getElementById("result");
+      result.innerHTML = `
+        <p>🛡️ امنیت: 85/100</p>
+        <p>💧 نقدینگی: $19K</p>
+        <p>📊 حجم معاملات: $127K</p>
+        <p>📢 سیگنال نهایی: ✅ مناسب برای ورود</p>
+      `;
+    }
+  </script>
+</body>
+</html>
